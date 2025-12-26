@@ -1,0 +1,99 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Data files (large)
+*.jsonl
+*.parquet
+*.csv
+*.zip
+
+# Model files (large, download separately)
+models/
+*.pt
+*.pth
+*.safetensors
+*.bin
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs and outputs
+logs/
+runs/
+*.out
+*.err
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+.pip-cache/
+
+# Package files
+src.tar.gz
+*.tar.gz
+
+# GreatLakes specific
+work_symlink/
+
+
+# Organized folders
+logs/*.log
+pids/*.pid
+!logs/.gitkeep
+!pids/.gitkeep
+
+# Raw data files (too large for git)
+data/raw/
+data/processed/
+data/model_ready/
+data/submission_files/
+data/nltk_data/
+
+# PDF files (problem statement)
+*.pdf
+
+# Documentation files (consolidated into README.md)
+HOW_TO_RUN_ENSEMBLE.md
+MODELING_APPROACH.md
+
+# GitHub setup guides (not part of project)
+GIT_GUIDE.md
+PUSH_TO_GITHUB.md
+GITHUB_SETUP.md
+FILES_TO_PUSH.md
+check_files.py
+push_to_github.bat
+
+# Model files (large, download separately)
+models/
+*.pkl
+*.pt
+*.pth
+*.safetensors
+*.bin
